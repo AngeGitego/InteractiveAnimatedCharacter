@@ -1,0 +1,28 @@
+fileFormatVersion: 2
+guid: ad80501c06aff1c4bbc790c0f5b0b884
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Changa
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 5ec90979bfdeeea49887303dd1ea6823, type: 3}
+  - {fileID: 12800000, guid: 3dc7514e5e5561448a5ab131ef5a7892, type: 3}
+  - {fileID: 12800000, guid: 7a8eb472730859948ac4760d6e95e640, type: 3}
+  - {fileID: 12800000, guid: 849a72a57e8f08a48ba296ade42859d8, type: 3}
+  - {fileID: 12800000, guid: e5d3e3b974a6fc345a929f622b12d4e9, type: 3}
+  - {fileID: 12800000, guid: b23b8cc53e0d0b049b20c1608ee78253, type: 3}
+  - {fileID: 12800000, guid: 6212b0b30e5e0ae4d8220c90cab8732a, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
